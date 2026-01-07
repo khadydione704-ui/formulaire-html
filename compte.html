@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>création de votre compte d'accès</title>
+    <style>
+        section {
+            width: 50%;
+            border: 1px solid;
+            margin-left: 25%;
+            border-radius: 4px;
+        }
+
+        h4 {
+            text-align: center;
+            padding: 10px;
+            background-color: lightgray;
+        }
+
+        #infos {
+            color: red;
+            font-size: 14px;
+            margin: 2px;
+        }
+
+        .inf {
+            margin-bottom: 20px;
+        }
+
+        .val {
+            background: rgb(98, 208, 98);
+            color: #fff;
+            padding: 8px 16px;
+        }
+
+        .ann {
+            background: rgb(241, 83, 83);
+            color: #fff;
+            padding: 8px 16px;
+
+        }
+
+        .reg {
+            background-color: skyblue;
+            border-color: skyblue;
+            margin-top: 1px;
+            padding: 8px 16px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        label {
+            margin-bottom: 4px;
+        }
+
+        input,
+        select {
+            width: 50%;
+            padding: 1px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>création de votre compte d'accès</h4>
+        <div id="infos">
+           <h3> .Tous les champs sont obligatoires.</h3>
+        </div>
+        <div id="infos">
+            <h3> .Le mot de passe doit contenir 8 caractères au minimum avec un mélange de chiffres et lettres.</h3>
+
+        </div>
+        <form>
+            <div class="inf">
+                <label for="">Type d' identifiant:</label>
+                <label for="Type d' Identifiant"></label>
+                <select required>
+                    <option value="">Selectionner le type d' identifiant</option>
+                    <option value="">Numéro Carte d'étudiant</option>
+                    <option value="">Numéro Table</option>
+                    <option value="">CNI/Passport</option>
+                    <option value="">INE</option>
+                </select>
+            </div>
+            <div class="inf">
+                <label for="">Votre Identifiant:</label>
+                <input type="text" name="id" placeholder="Votre Identifiant">
+            </div>
+            <div class="inf">
+                <label for=""> Nom:</label>
+                <input type="text" name="nom" placeholder="Nom de famille">
+            </div>
+            <div class="inf">
+                <label for="">Prénoms:</label>
+                <input type="text" name="prenoms" placeholder="Prénoms">
+            </div>
+            <div class="inf">
+                <label for=""> Mot de passe:</label>
+                <input type="password" name="mp" placeholder="créer un mot de passe pour la connexion à">
+            </div>
+            <div class="inf">
+                <label for="">Confirmation du mot de passe:</label>
+                <input type="password" name="mp" placeholder="confirmer votre mot de passe ">
+            </div>
+            <div class="inf">
+                <label for="">E-mail personnel:</label>
+                <input type="text" name="E-mail" placeholder="E-mail personnel">
+            </div>
+            <div>
+                <button class="reg">Régénéré</button>
+            </div>
+            <div class="buttons">
+                <button class="val">Valider</button>
+                <button class="ann">Annuler</button>
+
+            </div>
+        </form>
+    </section>
+
+</body>
+
+</html>
